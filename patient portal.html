@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hospital Website</title>
+    <link rel="stylesheet" href="patient.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <img class="logo" src="image/download.png" alt="">
+      <div class="brand-text">
+        <strong>Regional Hospital</strong>
+        <span>Bamenda‑Cameroon</span>
+      </div>
+    </div>
+
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav id="siteNav" class="nav" aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a  href="services.html">Services</a>
+      <a href="doctor.html">Doctors</a>
+      <a href="patient portal.html"  class="active">Consultation</a>
+      <a href="contact.html">Contact</a>
+     
+      
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-overlay">
+      <h1>Consultation and Patient Portal</h1>
+      <p>One page for booking, results, and follow-up contact.</p>
+    </div>
+  </section>
+
+  <!-- Patient Consultation Form -->
+  <section class="form-section">
+    <h2>Patient Consultation Form</h2>
+    <form id="consultationForm">
+      <div class="form-grid">
+        <label>Name:</label><input type="text" name="patient_name" required>
+        <label>Phone:</label><input type="tel" name="phone" required>
+        <label>Date:</label><input type="date" name="date" required>
+        <label>Gender:</label>
+        <select name="gender" required>
+          <option value="">Select</option>
+          <option>Male</option><option>Female</option><option>Other</option>
+        </select>
+        <label>Doctor’s Name:</label><input type="text" name="doctor_name" required>
+        <label>Doctor Number:</label><input type="text" name="doctor_number" required>
+        <label>Symptoms / Sickness:</label><input type="text" name="sick_name" required>
+        <label>Patient Image:</label><input type="file" name="patient_image" accept="image/*">
+        <label>Amount:</label><input type="number" name="amount" required>
+        <label>Doctor’s Comment:</label><textarea name="comment" rows="3"></textarea>
+      </div>
+      <button type="submit">Submit Consultation</button>
+    </form>
+  </section>
+
+  <!-- Doctor Results Section -->
+  <section class="results-section">
+    <h2>Doctor’s Results</h2>
+    <form id="resultsForm">
+      <div class="form-grid">
+        <label>Diagnosis:</label><input type="text" name="diagnosis" required>
+        <label>Prescription:</label><textarea name="prescription" rows="3" required></textarea>
+        <label>Follow-up Date:</label><input type="date" name="followup_date">
+        <label>Doctor Signature:</label><input type="file" name="doctor_sign" accept="image/*">
+      </div>
+      <button type="submit">Send Results to Patient</button>
+    </form>
+  </section>
+
+  <!-- Contact Doctor Section -->
+  <section class="contact-doctor">
+    <h2>Contact Your Doctor</h2>
+    <p>If you need follow-up, contact your doctor directly:</p>
+    <ul>
+      <li><strong>Doctor:</strong> Dr. Jane Doe</li>
+      <li><strong>Email:</strong> dr.jane@example.com</li>
+      <li><strong>Phone:</strong> +237 600 123 456</li>
+    </ul>
+    <button onclick="window.location.href='mailto:dr.jane@example.com'">Email Doctor</button>
+  </section>
+      <footer>
+        <p>&copy;Regional Hospital</p>
+      </footer>
+        <script src="pp.js"></script>
+</body>
+</html>

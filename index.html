@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Regional Hospital Bamenda</title>
+   
+    <!-- Using a common icon library for the medical symbol -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="topbar">
+        <div class="brand">
+          <img class="logo" src="image/download.png" alt="">
+          <div class="brand-text">
+            <strong>Regional Hospital</strong>
+            <span>Bamenda‑Cameroon</span>
+          </div>
+        </div>
+    
+        <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+    
+        <nav id="siteNav" class="nav" aria-label="Primary">
+          <a href="index.html" class="active" >Home</a>
+          <a href="about.html">About</a>
+          <a href="services.html">Services</a>
+          <a href="doctor.html">Doctors</a>
+          <a href="patient portal.html" class="pill">Consultation</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </header>
+
+    <main>
+        <!-- <section class="search-section">
+            <div class="search-bar">
+                Search
+            </div>
+        </section> -->
+        <section class="search-section">
+            <input type="text" id="searchInput" placeholder="Search" class="search" >
+            <button onclick="searchFunction()" class="hero-buttons" id="search-button">Search</button>
+        </section>
+
+        <section class="hero-section">
+            <h2>Welcome to Regional Hospital Bamenda</h2>
+            <p>where compassion and care meet cutting edge medical expertise. We're dedicated to providing exceptional healthcare services to our patients and community</p>
+            <!-- <div class="hero-buttons">
+                <button class="services-offer-button">our services offer</button>
+                <button class="view-menus-button">View menus</button>
+            </div> -->
+        </section>
+        <section class=" buttons" >
+            <button class="services-offer-button" onclick="showServices()">our services offer</button><br><br>
+            <button class="view-menus-button" onclick="viewMenu()">View menus</button>
+        </section>
+    
+    </main>
+    <footer>
+        <b>&copy;Regional Hospital </b>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Page - Regional Hospital</title>
+    <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+
+    <header class="topbar">
+        <div class="brand">
+          <img class="logo" src="image/download.png" alt="">
+          <div class="brand-text">
+            <strong>Regional Hospital</strong>
+            <span>Bamenda‑Cameroon</span>
+          </div>
+        </div>
+    
+        <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+    
+        <nav id="siteNav" class="nav" aria-label="Primary">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a  href="services.html">Services</a>
+          <a href="doctor.html">Doctors</a>
+          <a href="patient portal.html" class="pill">Consultation</a>
+          <a  class="active" href="Contact.html">Contact</a>
+   
+        </nav>
+      </header>
+      
+  <section class="hero">
+    <div class="container">
+      <h1>CONTACT PAGE</h1>
+    </div>
+  </section>
+
+  <!-- Contact content card -->
+  <main class="container">
+    <section class="contact-card" aria-labelledby="contactTitle">
+      <div class="card-inner">
+        <div class="form-col">
+          <h2 id="contactTitle">Contact</h2>
+          <p class="muted">We’re here to help. Fill out the form and our team will respond promptly.</p>
+
+          <form id="contactForm" novalidate>
+            <div class="row">
+              <div class="field">
+                <label for="name">Name</label>
+                <input id="name" name="name" type="text" placeholder="e.g., Jane Doe" required minlength="2" />
+                <span class="error" id="err-name"></span>
+              </div>
+              <div class="field">
+                <label for="phone">Phone number</label>
+                <input id="phone" name="phone" type="tel" placeholder="+237 653 256 565" pattern="^[+()0-9\\s-]{7,20}$" />
+                <span class="error" id="err-phone"></span>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" placeholder="you@example.com" required />
+              <span class="error" id="err-email"></span>
+            </div>
+
+            <div class="row">
+              <div class="field">
+                <label for="subject">Subject</label>
+                <input id="subject" name="subject" type="text" placeholder="General Inquiry / Billing / Feedback" required minlength="3" />
+                <span class="error" id="err-subject"></span>
+              </div>
+              <div class="field">
+                <label for="department">Department</label>
+                <select id="department" name="department" required>
+                  <option value="">Select department</option>
+                  <option>Emergency</option>
+                  <option>Outpatient</option>
+                  <option>Cardiology</option>
+                  <option>Pediatrics</option>
+                  <option>Obstetrics & Gynecology</option>
+                  <option>Pharmacy</option>
+                  <option>General Inquiry</option>
+                </select>
+                <span class="error" id="err-department"></span>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Write your message..." required minlength="10"></textarea>
+              <span class="error" id="err-message"></span>
+            </div>
+
+            <label class="checkbox">
+              <input id="consent" type="checkbox" required />
+              <span>I agree to be contacted regarding my inquiry.</span>
+            </label>
+            <span class="error" id="err-consent"></span>
+
+            <div class="actions">
+              <button class="btn primary" type="submit" id="submitBtn">Submit</button>
+              <button class="btn ghost" type="button" id="mailtoBtn">Use email app</button>
+            </div>
+          </form>
+
+          <div class="socials">
+            <a class="social whatsapp" href="https://wa.me/237653256565" target="_blank" rel="noopener">WhatsApp</a>
+            <a class="social facebook" href="https://facebook.com/" target="_blank" rel="noopener">Facebook</a>
+            <a class="social whatsapp" href="https://wa.me/237" target="_blank" rel="noopener">WhatsApp</a>
+          </div>
+        </div>
+
+        <aside class="info-col">
+          <div class="photo">
+            <!-- You can replace this with a local image or keep the placeholder shape -->
+            <div class="photo-shape" aria-hidden="true"></div>
+            <img src="image/6.jpg" alt="Hospital staff" />
+          </div>
+
+          <div class="info">
+            <h3>Contact info</h3>
+            <p>
+              <strong>Phone Number:</strong><br />
+              <a href="tel:+237653256565">653256565</a>
+            </p>
+            <p>
+              <strong>Email us:</strong><br />
+              <a id="mailtoLink" href="mailto:tangusuccess@gmail.com">hospital@gmail.com</a>
+            </p>
+            <p>
+              <strong>Location:</strong><br />
+              Bamenda
+            </p>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+       <!-- Footer -->
+    <footer>
+        &copy;Regional Hospital
+    </footer>
+    <script src="contact.js"></script>
+</body>
+</html>
+
